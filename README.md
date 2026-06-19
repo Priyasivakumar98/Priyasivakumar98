@@ -1,5 +1,5 @@
 # 💫 About Me:
-Aspiring DevOps Engineer with hands-on experience in CI/CD pipeline implementation, Infrastructure as Code (Terraform), Configuration Management (Ansible), Containerization (Docker), and Container Orchestration (Kubernetes).<br><br>🔹 Skilled in Jenkins, Docker, Kubernetes, Terraform, Ansible, Git, and Azure DevOps<br>🔹 Passionate about Cloud Computing, Automation, and DevOps Practices<br>🔹 Experienced in building and deploying end-to-end CI/CD pipelines<br>🔹 Continuously learning and improving technical and problem-solving skills<br><br>I am actively seeking opportunities to contribute, learn, and grow as a DevOps Engineer.
+Aspiring DevOps Engineer with hands-on experience in CI/CD pipeline implementation, Infrastructure as Code (Terraform), Configuration Management (Ansible), Containerization (Docker), and Container Orchestration (Kubernetes).<br><br>🔹 Skilled in Jenkins, Docker, Kubernetes, Terraform, Ansible, Git <br>🔹 Passionate about Cloud Computing, Automation, and DevOps Practices<br>🔹 Experienced in building and deploying end-to-end CI/CD pipelines<br>🔹 Continuously learning and improving technical and problem-solving skills<br><br>I am actively seeking opportunities to contribute, learn, and grow as a DevOps Engineer.
 
 
 ## 🌐 Socials:
